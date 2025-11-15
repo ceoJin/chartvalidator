@@ -1,0 +1,2 @@
+# chartvalidator
+trading chart analyzer
